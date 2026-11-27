@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog - Velozes e Furiosos</title>
+
+    <style>
+        /* Estilo geral da página */
+        body {
+            background-color: #171717;
+            color: #eeeeee;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Cabeçalho do blog */
+        header {
+            background: linear-gradient(135deg, #080808, #920808);
+            color: white;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            padding: 30px 20px;
+            border: 3px solid #c00000;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.25);
+        }
+
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 15px;
+            color: #dddddd;
+        }
+
+        /* Área principal */
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Cada publicação do blog */
+        article {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background-color: #252525;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            border-left: 5px solid #c00000;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+
+        /* Efeito ao passar o mouse pelo post */
+        article:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Imagens dos posts */
+        article img {
+            width: 160px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #a00000;
+        }
+
+        /* Títulos dos posts */
+        article h2 {
+            color: #ff3333;
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        /* Nome do autor */
+        .artigo-autor {
+            font-weight: bold;
+            color: #bbbbbb;
+            font-size: 14px;
+        }
+
+        /* Texto dos posts */
+        article p {
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Botões de reação */
+        button {
+            cursor: pointer;
+            padding: 7px 12px;
+            font-size: 14px;
+            margin-right: 5px;
+            background-color: #3a3a3a;
+            color: white;
+            border: 1px solid #c00000;
+            border-radius: 20px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #920808;
+        }
+
+        /* Rodapé */
+        footer {
+            max-width: 800px;
+            margin: 30px auto 0;
+            padding: 18px;
+            text-align: center;
+            color: #aaaaaa;
+            border-top: 2px solid #920808;
+            font-size: 13px;
+        }
+
+        /* Ajuste para celulares */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            article {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            article img {
+                width: 100%;
+                height: 190px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>VELOZES & FURIOSOS</h1>
+        <p>Velocidade, carros incríveis, adrenalina e família!</p>
+    </header>
+
+    <main>
+
+        <!-- PRIMEIRO POST -->
+        <article>
+            <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600"
+                alt="Carro esportivo em destaque">
+
+            <div>
+                <h2>Bem-vindos ao mundo de Velozes e Furiosos!</h2>
+
+                <p class="artigo-autor">Por: Whallace Ramos</p>
+
+                <p>
+                    Bem-vindos ao meu blog! Aqui vamos conhecer curiosidades,
+                    personagens, carros e momentos marcantes da franquia
+                    Velozes e Furiosos. Prepare-se para muita velocidade!
+                </p>
+
+                <button class="reacao">❤️ <span>0</span></button>
+                <button class="reacao">👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- SEGUNDO POST -->
+        <article>
+            <img
+                src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+                alt="Carro esportivo visto de frente">
+
+            <div>
+                <h2>Quem é Dominic Toretto?</h2>
+
+                <p class="artigo-autor">Por: Whallace Ramos</p>
+
+                <p>
+                    Dominic Toretto é um dos personagens principais da
+                    franquia. Conhecido por sua paixão por carros e
+                    velocidade, ele também mostra que a família e a
+                    lealdade são muito importantes.
+                </p>
+
+                <button class="reacao">❤️ <span>0</span></button>
+                <button class="reacao">👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- TERCEIRO POST -->
+        <article>
+            <img
+                src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600"
+                alt="Carro esportivo em uma estrada">
+
+            <div>
+                <h2>Os carros mais marcantes da franquia</h2>
+
+                <p class="artigo-autor">Por: Whallace Ramos</p>
+
+                <p>
+                    A franquia ficou famosa pelos seus carros incríveis.
+                    Entre os modelos mais lembrados estão o Dodge Charger
+                    de Dominic e o Toyota Supra que marcou o primeiro filme.
+                    Cada carro tem sua própria história!
+                </p>
+
+                <button class="reacao">❤️ <span>0</span></button>
+                <button class="reacao">👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- QUARTO POST -->
+        <article>
+            <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600"
+                alt="Carro esportivo em uma fotografia">
+
+            <div>
+                <h2>O verdadeiro significado de família</h2>
+
+                <p class="artigo-autor">Por: Whallace Ramos</p>
+
+                <p>
+                    Além das corridas e da ação, um dos principais temas
+                    dos filmes é a família. Os personagens mostram que
+                    amizade, confiança e união são fundamentais para
+                    enfrentar qualquer desafio.
+                </p>
+
+                <button class="reacao">❤️ <span>0</span></button>
+                <button class="reacao">👍 <span>0</span></button>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Meu Blog Velozes & Furiosos</p>
+        <p>Velocidade é importante, mas família vem primeiro!</p>
+    </footer>
+
+    <script>
+        // Seleciona todos os botões de reação da página.
+        const botoes = document.querySelectorAll(".reacao");
+
+        // Percorre cada botão individualmente.
+        botoes.forEach(function(botao) {
+
+            // Controla se o botão já recebeu uma curtida.
+            let curtiu = false;
+
+            // Identifica quando o botão é clicado.
+            botao.addEventListener("click", function() {
+
+                // Seleciona o contador dentro do botão.
+                let texto = botao.querySelector("span");
+
+                // Verifica se o botão ainda não foi curtido.
+                if (curtiu === false) {
+
+                    // Aumenta o contador em 1.
+                    texto.textContent++;
+                    curtiu = true;
+
+                } else {
+
+                    // Diminui o contador em 1.
+                    texto.textContent--;
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
